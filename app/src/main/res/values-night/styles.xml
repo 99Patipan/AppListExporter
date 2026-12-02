@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.AppListExporter" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:colorAccent">#7FD6B1</item>
+    </style>
+</resources>

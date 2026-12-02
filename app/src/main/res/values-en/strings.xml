@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">App List Exporter</string>
+    <string name="subtitle">Installed apps and package names</string>
+    <string name="loading">Loading app list…</string>
+    <string name="found_apps">Found %1$d apps on this device</string>
+    <string name="load_error">Could not read the app list: %1$s</string>
+    <string name="search_label">Search app name or package name</string>
+    <string name="showing_count">Showing %1$d of %2$d apps</string>
+    <string name="filter_all">All</string>
+    <string name="filter_user">User apps</string>
+    <string name="filter_system">System apps</string>
+    <string name="export_button">Export %1$d apps as TXT</string>
+    <string name="export_ok">TXT file exported</string>
+    <string name="export_fail">Could not save: %1$s</string>
+    <string name="export_open_fail">Could not open the destination file</string>
+    <string name="empty_none">No apps found</string>
+    <string name="empty_search">No matching results</string>
+    <string name="refresh">Refresh</string>
+</resources>

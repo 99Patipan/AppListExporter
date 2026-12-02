@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">App List Exporter</string>
+    <string name="subtitle">รายชื่อแอปและ Package Name</string>
+    <string name="loading">กำลังโหลดรายชื่อแอป…</string>
+    <string name="found_apps">พบ %1$d แอปในเครื่อง</string>
+    <string name="load_error">ไม่สามารถอ่านรายชื่อแอปได้: %1$s</string>
+    <string name="search_label">ค้นหาชื่อแอปหรือ Package Name</string>
+    <string name="showing_count">แสดง %1$d จาก %2$d แอป</string>
+    <string name="filter_all">ทั้งหมด</string>
+    <string name="filter_user">แอปผู้ใช้</string>
+    <string name="filter_system">แอประบบ</string>
+    <string name="export_button">ส่งออก %1$d แอปเป็นไฟล์ TXT</string>
+    <string name="export_ok">ส่งออกไฟล์ TXT แล้ว</string>
+    <string name="export_fail">บันทึกไม่สำเร็จ: %1$s</string>
+    <string name="export_open_fail">เปิดไฟล์ปลายทางไม่ได้</string>
+    <string name="empty_none">ไม่พบแอป</string>
+    <string name="empty_search">ไม่พบรายการที่ค้นหา</string>
+    <string name="refresh">รีเฟรช</string>
+</resources>
